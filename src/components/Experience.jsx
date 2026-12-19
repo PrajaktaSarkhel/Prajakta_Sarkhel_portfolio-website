@@ -16,10 +16,10 @@ export default function Experience() {
       spotlight: 'rgba(16, 185, 129, 0.14)',
       logo: '/truelogic_logo.png',
       highlights: [
-        'Integrated a dual-model self-hosted LLM (PHP, Python, JS) into an international bilingual (EN/ES) platform with per-simulator toggling.',
-        'Built PHP CLI utilities for audio migration/restore and fixed session-termination and admin UI flows.',
-        'Delivered 34 REST APIs across 8 modules (TypeScript, Express, MongoDB), React admin views, and 175 tests (~89% of backend suite).',
-        'Implemented Argon2id/JWT auth with refresh rotation and Busboy streaming uploads (9 formats, 500 MB max).'
+        'Integrated a dual-model self-hosted LLM into a international bilingual (EN/ES) platform.',
+        'Built PHP CLI tools for audio migration and fixed session/admin UI flows.',
+        'Shipped 34 REST APIs across 8 modules, React admin UI, and 175 tests (~89%).',
+        'Added Argon2id/JWT refresh auth and 500 MB streaming uploads (9 formats).'
       ],
       skills: ['PHP', 'Python', 'TypeScript', 'Express', 'MongoDB', 'React', 'Argon2id/JWT', 'LLM']
     },
