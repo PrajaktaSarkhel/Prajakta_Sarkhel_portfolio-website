@@ -7,6 +7,23 @@ import CarouselReveal from './ui/CarouselReveal';
 export default function Experience() {
   const experiences = [
     {
+      role: 'SDE Intern',
+      company: 'Truelogic India',
+      employmentType: 'Internship',
+      period: 'Oct 2026 – Present',
+      location: 'Hyderabad, IN · Remote',
+      isCurrent: true,
+      spotlight: 'rgba(16, 185, 129, 0.14)',
+      logo: '/truelogic_logo.png',
+      highlights: [
+        'Integrated a dual-model self-hosted LLM (PHP, Python, JS) into an international bilingual (EN/ES) platform with per-simulator toggling.',
+        'Built PHP CLI utilities for audio migration/restore and fixed session-termination and admin UI flows.',
+        'Delivered 34 REST APIs across 8 modules (TypeScript, Express, MongoDB), React admin views, and 175 tests (~89% of backend suite).',
+        'Implemented Argon2id/JWT auth with refresh rotation and Busboy streaming uploads (9 formats, 500 MB max).'
+      ],
+      skills: ['PHP', 'Python', 'TypeScript', 'Express', 'MongoDB', 'React', 'Argon2id/JWT', 'LLM']
+    },
+    {
       role: 'Software Development Engineer',
       company: 'Hunt Digital Media',
       employmentType: 'Full-time & Internship',
@@ -43,7 +60,7 @@ export default function Experience() {
   ];
 
   return (
-    <section id="experience" className="py-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto relative">
+    <section id="experience" className="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative">
       <CarouselReveal direction="up">
         <SectionHeading
           badge="Experience & Mentorship"
@@ -54,11 +71,11 @@ export default function Experience() {
       </CarouselReveal>
 
       <CarouselReveal stagger direction="up">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7 items-stretch">
           {experiences.map((exp, idx) => (
             <SpotlightCard 
               key={idx}
-              className="carousel-card p-6 sm:p-8 flex flex-col justify-between h-full transition-all duration-300 hover:border-cyan-500/30"
+              className="carousel-card p-6 sm:p-7 flex flex-col justify-between h-full transition-all duration-300 hover:border-cyan-500/30"
               spotlightColor={exp.spotlight}
             >
             <div>
@@ -97,7 +114,7 @@ export default function Experience() {
               </div>
 
               {/* Period & Location Metadata Bar */}
-              <div className="flex items-center justify-between gap-2 py-2.5 border-b border-slate-200/60 dark:border-white/5 text-xs font-mono text-slate-600 dark:text-slate-400">
+              <div className="flex flex-wrap items-center justify-between gap-2 py-2.5 border-b border-slate-200/60 dark:border-white/5 text-xs font-mono text-slate-600 dark:text-slate-400">
                 <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/5 border border-slate-300 dark:border-white/10 text-slate-800 dark:text-slate-300">
                   <Calendar className="w-3.5 h-3.5 text-slate-500 dark:text-slate-400" />
                   <span>{exp.period}</span>
